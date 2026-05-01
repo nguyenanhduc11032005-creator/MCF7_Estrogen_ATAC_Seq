@@ -1,1 +1,22 @@
-# Cap nhat file gitignore
+# Các thư mục thư viện/môi trường
+node_modules/
+env/
+venv/
+.conda/
+__pycache__/
+.Rproj.user/
+
+# Dữ liệu nặng (Đặc biệt quan trọng với RNA-seq)
+data/
+raw_data/
+results/
+*.fastq
+*.fq
+*.bam
+*.sam
+*.vcf
+*.bigWig
+
+# Các file tạm của hệ thống
+.DS_Store
+Thumbs.db
